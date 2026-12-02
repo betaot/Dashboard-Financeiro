@@ -94,4 +94,4 @@ Não há banco de dados nem servidor de aplicação. As informações são grava
 
 - Eliabe Sales
 - Gabriel Pontes
-- Ian Cassundé dos Santos
+- Ian Cassundé
